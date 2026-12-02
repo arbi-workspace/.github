@@ -1,35 +1,50 @@
 <p align="center">
-  <img src="hero.png" width="100%" alt="Arbi wordmark on a black and lavender background" />
+  <a href="https://arbi-frontend-gilt.vercel.app/poc">
+    <img src="https://raw.githubusercontent.com/arbi-workspace/.github/main/profile/hero-court.jpg" width="100%" alt="Arbi. Two sides. One clear view. Practice sports arbitrage. Two translucent comparison panels face each other on a violet-lit basketball court." />
+  </a>
 </p>
 
-<h2 align="center">See both sides of the trade.</h2>
+<h3 align="center">The practice workspace for sports arbitrage.</h3>
 
 <p align="center">
-  <a href="https://arbi-frontend-gilt.vercel.app/poc">Try the practice demo</a> · Sign-in required
+  <a href="https://arbi-frontend-gilt.vercel.app/poc">Practice Demo</a> ·
+  <a href="https://arbi-frontend-gilt.vercel.app/paper-trading">Paper Trading</a> ·
+  <a href="https://arbi-frontend-gilt.vercel.app/simulations">Simulations</a> ·
+  <a href="https://github.com/orgs/arbi-workspace/repositories">Repositories</a>
 </p>
 
 ---
 
-Arbi brings an arbitrage opportunity into focus. Review the odds, size both sides, and follow the outcome through a paper trade.
-
-## One practice trade
+An arbitrage quote is only the start. The prices can move, one side can fail, and costs can change the result. **Arbi gives you a place to rehearse the whole trade** with a paper balance and a record of what happened on each side.
 
 ```text
-Find a pair  →  Review both bets  →  Simulate settlement  →  See the result
+Compare both prices.
+Work out the stakes and costs.
+See the result for either outcome.
 ```
 
-The demo starts with a simulated balance. It walks through the trade step by step, then lets you inspect the odds, stakes, and result in more detail.
+## A practice trade
+
+```text
+FIND A PAIR  →  SIZE BOTH SIDES  →  SIMULATE SETTLEMENT  →  REVIEW THE RESULT
+```
+
+A practice pair with fictional decimal odds of **2.10 on each side** and **$50 per side** would return **$105 gross** on either winning side if both bets are accepted and settle as expected. That’s **$5 before costs** in this example. The simulation lab lets you see what changes when a price moves or the second bet fails.
 
 ## Repositories
 
 | Repository | What it does |
 | --- | --- |
-| [arbi-frontend](https://github.com/arbi-workspace/arbi-frontend) | Next.js workspace for guided practice, paper trading, and simulations. |
-| [arbi-backend](https://github.com/arbi-workspace/arbi-backend) | Express API for arbitrage calculations and paper-trade state. |
-| [sureset-arbitrage](https://github.com/arbi-workspace/sureset-arbitrage) | Prototype for exploring the arbitrage interface. |
+| **[arbi-frontend](https://github.com/arbi-workspace/arbi-frontend)** | The Next.js workspace for guided practice, paper trading, and simulations. |
+| **[arbi-backend](https://github.com/arbi-workspace/arbi-backend)** | The Express API for stake calculations, paper positions, and settlement simulations. |
+| **[sureset-arbitrage](https://github.com/arbi-workspace/sureset-arbitrage)** | The prototype for exploring the arbitrage interface. |
 
-Repository access is limited to authorized collaborators.
+The application requires sign-in. Source repositories require GitHub access.
 
 ## Where it stands
 
-Arbi is a working proof of concept. The guided demo uses pretend funds and simulated settlement. It places no real bets and connects to no sportsbook accounts.
+- **Guided demo.** Walk through one simulated trade from quote to settlement.
+- **Paper trading.** Review observed odds and track hypothetical positions with a simulated balance.
+- **Simulations.** Run repeatable batches with modeled costs, delays, and failed hedges.
+
+All execution and balances are simulated.

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.png" width="100%" alt="Arbi wordmark on a black and lavender background" />
+  <img src="hero.png" width="100%" alt="Arbi wordmark on a black and lavender background" />
 </p>
 
 <h2 align="center">See both sides of the trade.</h2>

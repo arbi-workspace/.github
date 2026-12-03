@@ -21,11 +21,9 @@
 
 ## A practice trade
 
-Choose a pretend amount, then select **Connect & run**. Follow both sides through settlement and see the result after demo costs.
+Enter a pretend amount. Select **Connect & run**. See the result after demo costs.
 
-In a fictional pair, two $50 stakes at 2.10 decimal odds return **$105 gross** on either outcome if both bets are accepted and settle as expected. That leaves **$5 before costs**.
-
-See how a price change or a failed second bet affects the result. [Open Simulations](https://arbi-frontend-gilt.vercel.app/simulations).
+Two $50 stakes at 2.10 demo odds produce a **$105 gross payout** if either side wins and both bets settle as expected. That’s **$5 before costs**.
 
 ## Repositories
 

@@ -15,21 +15,32 @@
 
 ---
 
-An arbitrage quote is only the start. The prices can move, one side can fail, and costs can change the result. **Arbi gives you a place to rehearse the whole trade** with a paper balance and a record of what happened on each side.
-
-```text
-Compare both prices.
-Work out the stakes and costs.
-See the result for either outcome.
-```
+> **An arbitrage quote is only the start.**
+>
+> Prices can move, one side can fail, and costs can change the result. Arbi lets you rehearse the full trade with a paper balance and a record of both sides.
 
 ## A practice trade
 
-```text
-FIND A PAIR  →  SIZE BOTH SIDES  →  SIMULATE SETTLEMENT  →  REVIEW THE RESULT
+```mermaid
+flowchart LR
+  amount([Choose an amount]) --> pair[Compare prices and size both sides]
+  pair --> settle[Simulate settlement]
+  settle --> result([Review the result])
+  classDef step fill:#20112e,stroke:#9f70d8,stroke-width:2px,color:#f3e6ff
+  classDef finish fill:#432369,stroke:#c5a3ff,stroke-width:2px,color:#ffffff
+  class amount,pair,settle step
+  class result finish
+  linkStyle default stroke:#a480c9,stroke-width:2px
 ```
 
-A practice pair with fictional decimal odds of **2.10 on each side** and **$50 per side** would return **$105 gross** on either winning side if both bets are accepted and settle as expected. That’s **$5 before costs** in this example. The simulation lab lets you see what changes when a price moves or the second bet fails.
+| Fictional pair | Paper example |
+| --- | ---: |
+| Decimal odds | 2.10 per side |
+| Stakes | $50 per side · $100 total |
+| Gross payout if either side wins | **$105** |
+| Gain before costs | **+$5** |
+
+This example assumes both bets are accepted and settle as expected. To see how a price move or a failed second bet changes the result, [open Simulations](https://arbi-frontend-gilt.vercel.app/simulations).
 
 ## Repositories
 
@@ -37,7 +48,6 @@ A practice pair with fictional decimal odds of **2.10 on each side** and **$50 p
 | --- | --- |
 | **[arbi-frontend](https://github.com/arbi-workspace/arbi-frontend)** | The Next.js workspace for guided practice, paper trading, and simulations. |
 | **[arbi-backend](https://github.com/arbi-workspace/arbi-backend)** | The Express API for stake calculations, paper positions, and settlement simulations. |
-| **[sureset-arbitrage](https://github.com/arbi-workspace/sureset-arbitrage)** | The prototype for exploring the arbitrage interface. |
 
 The application requires sign-in. Source repositories require GitHub access.
 

@@ -19,11 +19,11 @@
 >
 > Prices can move, one side can fail, and costs can change the result. Arbi lets you rehearse the full trade with a paper balance and a record of both sides.
 
-## A practice trade
+## Paper trading first
 
-Enter a pretend amount. Select **Connect & run**. See the result after demo costs.
+Review both sides of a trade using observed odds and a simulated balance. Track each paper position through settlement.
 
-Two $50 stakes at 2.10 demo odds produce a **$105 gross payout** if either side wins and both bets settle as expected. That’s **$5 before costs**.
+Use paper results and simulations to evaluate stake sizing, price changes, and trading costs before any live execution.
 
 ## Repositories
 

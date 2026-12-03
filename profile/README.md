@@ -21,26 +21,11 @@
 
 ## A practice trade
 
-```mermaid
-flowchart LR
-  amount([Choose an amount]) --> pair[Compare prices and size both sides]
-  pair --> settle[Simulate settlement]
-  settle --> result([Review the result])
-  classDef step fill:#20112e,stroke:#9f70d8,stroke-width:2px,color:#f3e6ff
-  classDef finish fill:#432369,stroke:#c5a3ff,stroke-width:2px,color:#ffffff
-  class amount,pair,settle step
-  class result finish
-  linkStyle default stroke:#a480c9,stroke-width:2px
-```
+Choose a pretend amount, then select **Connect & run**. Follow both sides through settlement and see the result after demo costs.
 
-| Fictional pair | Paper example |
-| --- | ---: |
-| Decimal odds | 2.10 per side |
-| Stakes | $50 per side · $100 total |
-| Gross payout if either side wins | **$105** |
-| Gain before costs | **+$5** |
+In a fictional pair, two $50 stakes at 2.10 decimal odds return **$105 gross** on either outcome if both bets are accepted and settle as expected. That leaves **$5 before costs**.
 
-This example assumes both bets are accepted and settle as expected. To see how a price move or a failed second bet changes the result, [open Simulations](https://arbi-frontend-gilt.vercel.app/simulations).
+See how a price change or a failed second bet affects the result. [Open Simulations](https://arbi-frontend-gilt.vercel.app/simulations).
 
 ## Repositories
 
